@@ -2,6 +2,10 @@
 
 一款 Windows 本地磁盘分析和文件整理工具。用 C#、WinForms 和 WebView2 实现，界面资源随程序打包。无需管理员权限。
 
+**[下载 Windows x64 便携版（ZIP）](https://github.com/Aobaxi/shipan/releases/download/v1.0.0/shipan-win-x64.zip)** · [校验值与版本说明](https://github.com/Aobaxi/shipan/releases/tag/v1.0.0)
+
+适用于 Windows 10 或 11 x64，需要 .NET Framework 4.8 和 Edge WebView2 Runtime。完整解压，保留三个 DLL 与 Shipan.exe 在同一目录，双击 Shipan.exe。此版本未签名。建议先用测试文件检查暂存和还原，永久删除会绕过回收站。
+
 **先用少量副本试跑。** 普通清理会将文件移到同一卷的暂存区，暂时不会释放空间。在「暂存与撤销」中按住按钮 2 秒会永久删除所选暂存文件，绕过回收站，无法撤销。
 
 ## 使用
