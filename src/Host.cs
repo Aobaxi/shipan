@@ -13,7 +13,7 @@ using Microsoft.Web.WebView2.WinForms;
 
 [assembly: AssemblyTitle("拾盘 · 磁盘清理与整理")]
 [assembly: AssemblyProduct("拾盘")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.1.0.0")]
 namespace Shipan {
 static class Host {
     [DllImport("user32.dll")] public static extern int GetDpiForSystem();

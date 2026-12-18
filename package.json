@@ -1,6 +1,6 @@
 {
   "name": "shipan-desktop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Windows 本地磁盘分析和文件整理工具",
   "scripts": {
@@ -13,5 +13,6 @@
   "devDependencies": {
     "lucide": "0.468.0",
     "playwright-core": "1.64.0"
-  }
+  },
+  "license": "MIT"
 }
